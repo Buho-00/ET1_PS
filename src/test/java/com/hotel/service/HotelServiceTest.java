@@ -36,4 +36,10 @@ class HotelServiceTest {
         String resultado = service.registrar("101", "Carlos", "2026-12-01");
         assertEquals("El registro ha sido exitoso", resultado);
     }
+
+    @Test
+    void deberia_fallar_si_habitacion_no_tiene_tres_digitos() {
+        String resultado = service.registrar("10", "Carlos", "2026-12-01");
+        assertEquals("Ingrese una habitación valida", resultado);
+    }
 }

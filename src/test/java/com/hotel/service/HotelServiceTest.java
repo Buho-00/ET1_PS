@@ -30,4 +30,10 @@ class HotelServiceTest {
         String resultado = service.registrar("101", "Carlos", "2020-01-01");
         assertEquals("Debe ingresar una fecha valida", resultado);
     }
+
+    @Test
+    void deberia_registrar_correctamente() {
+        String resultado = service.registrar("101", "Carlos", "2026-12-01");
+        assertEquals("El registro ha sido exitoso", resultado);
+    }
 }

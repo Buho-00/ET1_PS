@@ -23,6 +23,6 @@ public class HotelService {
             return "Debe ingresar una fecha valida";
         }
 
-        return "";
+        return "El registro ha sido exitoso";
     }
 }

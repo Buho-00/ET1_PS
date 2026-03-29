@@ -8,6 +8,7 @@ public class HotelService
             return "Ingrese una habitación valida";
         }
 
-        return "";
+        return ""; //Aquí probamos.
+
     }
 }

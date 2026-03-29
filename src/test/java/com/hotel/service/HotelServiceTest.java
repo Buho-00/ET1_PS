@@ -24,4 +24,10 @@ class HotelServiceTest {
         String resultado = service.registrar("101", "Ana", "2026-12-01");
         assertEquals("Recuerde que el nombre del cliente debe contener al menos cuatro caracteres", resultado);
     }
+
+    @Test
+    void deberia_fallar_si_fecha_es_pasada() {
+        String resultado = service.registrar("101", "Carlos", "2020-01-01");
+        assertEquals("Debe ingresar una fecha valida", resultado);
+    }
 }

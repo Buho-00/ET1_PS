@@ -1,5 +1,7 @@
 package com.hotel.service;
 
+import java.time.LocalDate;
+
 public class HotelService {
 
     public String registrar(String habitacion, String nombre, String fecha) {
@@ -14,6 +16,11 @@ public class HotelService {
 
         if (!nombre.matches("[a-zA-Z]{4,}")) {
             return "Recuerde que el nombre del cliente debe contener al menos cuatro caracteres";
+        }
+
+        LocalDate fechaReserva = LocalDate.parse(fecha);
+        if (!fechaReserva.isAfter(LocalDate.now())) {
+            return "Debe ingresar una fecha valida";
         }
 
         return "";
